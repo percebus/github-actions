@@ -19,6 +19,6 @@ jobs:
           echo "job.workflow_repository: ${{ job.workflow_repository }}"
 
       - name: checkout
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
 
       - uses: ./.github/actions/a

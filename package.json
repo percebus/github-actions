@@ -4,7 +4,7 @@
   "description": "GitHub re-usable Actions & Workflows",
   "main": "index.js",
   "scripts": {
-    "_prettier": "prettier .",
+    "_prettier": "npx prettier@latest .",
     "prettier:write": "npm run _prettier -- --write",
     "prettier:check": "npm run _prettier -- --check",
     "lint": "npm run prettier:check",
@@ -28,8 +28,5 @@
   "bugs": {
     "url": "https://github.com/percebus/github-actions/issues"
   },
-  "homepage": "https://github.com/percebus/github-actions#readme",
-  "devDependencies": {
-    "prettier": "^3.6.2"
-  }
+  "homepage": "https://github.com/percebus/github-actions#readme"
 }
