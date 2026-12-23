@@ -1,4 +1,4 @@
-name: "[C]ontinuous [I]ntegration"
+name: prettier-check
 on:
   push:
   workflow_dispatch: # Allows you to run this workflow manually from the Actions tab
@@ -8,7 +8,6 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  lint:
-    uses: percebus/github-actions-npm/.github/workflows/run_script.yml@main
-    with:
-      script: lint
+  prettier-check:
+    name: prettier
+    uses: percebus/github-actions-prettier/.github/workflows/check.yml@main

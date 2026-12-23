@@ -9,10 +9,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: echo
-        run: | 
+        run: |
           pwd
           echo "github-actions/.../workflows/reusable_a.yml"
-      
+
       - name: job details
         run: |
           echo "job.workflow_sha: ${{ job.workflow_sha }}"

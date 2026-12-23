@@ -37,6 +37,12 @@ GitHub re-usable Actions &amp; Workflows
 | [`nvm`](https://github.com/percebus/github-actions-nvm)   | ✅\*   | N/A                 | ❌                 |
 | [`yarn`](https://github.com/percebus/github-actions-yarn) | ✅\*   | ✅                  | ❌                 |
 
+#### lint
+
+| Name                                                              | CodeQL | `dependency-review` | `semantic-release` |
+| ----------------------------------------------------------------- | ------ | ------------------- | ------------------ |
+| [`prettier`](https://github.com/percebus/github-actions-prettier) | ✅\*   | N/A                 | ❌                 |
+
 ### Python
 
 | Name                                                          | CodeQL | `dependency-review` | `semantic-release` |

@@ -7,6 +7,6 @@ on:
 jobs:
   directly:
     uses: ./.github/workflows/reusable_a.yml
- 
+
   main:
     uses: percebus/github-actions/.github/workflows/reusable_a.yml@main
