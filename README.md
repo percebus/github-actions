@@ -1,9 +1,12 @@
 # github-actions
 
-[![[C]ontinuous [I]ntegration](https://github.com/percebus/github-actions/actions/workflows/always.yml/badge.svg)](https://github.com/percebus/github-actions/actions/workflows/always.yml)
-[![Pull Request](https://github.com/percebus/github-actions/actions/workflows/pull_request.yml/badge.svg?event=pull_request)](https://github.com/percebus/github-actions/actions/workflows/pull_request.yml)
-
 [`LICENSE`](./LICENSE.md) | [`TODO`s](./TODO.md)
+
+- Pull Request
+  - [![Pull Request](https://github.com/percebus/github-actions/actions/workflows/pull_request.yml/badge.svg?event=pull_request)](https://github.com/percebus/github-actions/actions/workflows/pull_request.yml)
+- any
+  - [![prettier-check](https://github.com/percebus/github-actions/actions/workflows/prettier-check.yml/badge.svg)](https://github.com/percebus/github-actions/actions/workflows/prettier-check.yml)
+  - [![GitHub actions & workflows](https://github.com/percebus/github-actions/actions/workflows/github.yml/badge.svg)](https://github.com/percebus/github-actions/actions/workflows/github.yml)
 
 GitHub re-usable Actions &amp; Workflows
 
@@ -36,6 +39,12 @@ GitHub re-usable Actions &amp; Workflows
 | [`npm`](https://github.com/percebus/github-actions-npm)   | ✅\*   | ✅                  | ❌                 |
 | [`nvm`](https://github.com/percebus/github-actions-nvm)   | ✅\*   | N/A                 | ❌                 |
 | [`yarn`](https://github.com/percebus/github-actions-yarn) | ✅\*   | ✅                  | ❌                 |
+
+#### lint
+
+| Name                                                              | CodeQL | `dependency-review` | `semantic-release` |
+| ----------------------------------------------------------------- | ------ | ------------------- | ------------------ |
+| [`prettier`](https://github.com/percebus/github-actions-prettier) | ✅\*   | N/A                 | ❌                 |
 
 ### Python
 
